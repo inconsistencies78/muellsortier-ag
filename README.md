@@ -25,7 +25,7 @@ Das Projekt läuft im Browser, keine Installation nötig.
 https://teachablemachine.withgoogle.com/models/uDJsBdFzJ
 
 **Projekt in MIT RAISE Playground öffnen:**  
-https://playground.raise.mit.edu/main/?url=https://raw.githubusercontent.com/DEINNAME/REPONAME/main/muellsortier.sb3
+https://playground.raise.mit.edu/main/?url=https://raw.githubusercontent.com/inconsistencies78/muellsortier-ag/main/muellsortier.sb3
 
 ## Technologie
 
